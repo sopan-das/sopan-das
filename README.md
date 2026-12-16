@@ -11,7 +11,7 @@
   <a href="https://sopan-das.ai.studio/">
     <img src="https://img.shields.io/badge/Portfolio-sopan--das.ai.studio-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio" />
   </a>
-  <a href="https://lab-manager-xi.vercel.app/login/">
+  <a href="https://lab-manager-xi.vercel.app/">
     <img src="https://img.shields.io/badge/Live%20App-Lab%20Manager-1E293B?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Lab Manager" />
   </a>
   <a href="mailto:sopandas975@gmail.com">
