@@ -1,209 +1,64 @@
-\<div align="center">
+<div align="center">
 
-\<img src="./assets/github-banner.png" width="100%" alt="Sopan Das - Backend Engineering and AI"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0F172A&height=170&section=header&text=Sopan%20Das&fontSize=38&fontAlignY=36&fontColor=38BDF8&desc=Backend%20Engineer%20%7C%20AI%20Systems%20Builder%20%7C%20Tech%20Architect&descAlignY=58&descColor=E2E8F0" width="100%" />
 
-\<br/>
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&pause=1400&color=38BDF8&center=true&vCenter=true&repeat=true&width=720&lines=Building+scalable+APIs+%26+rock-solid+backends;Exploring+AI+agents%2C+LLMs+%26+smart+workflows;Shipping+clean+code+from+Narsingdi%2C+Bangladesh+%F0%9F%9A%80" alt="Typing SVG" />
+  </a>
 
-\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=23&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=700&lines=Hey%2C+I](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=23\&duration=3000\&pause=900\&color=38BDF8\&center=true\&vCenter=true\&width=700\&lines=Hey%2C+I)'m+Sopan+Das;Backend+Developer+in+Progress;Building+with+Python+%26+FastAPI;Exploring+Artificial+Intelligence" alt="Typing SVG"/>
+  <br/>
 
-### Building reliable backends. Exploring intelligent systems.
+  <a href="https://sopan-das.ai.studio/">
+    <img src="https://img.shields.io/badge/Portfolio-sopan--das.ai.studio-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio" />
+  </a>
+  <a href="https://ziz-parliament-pwa.vercel.app/">
+    <img src="https://img.shields.io/badge/Live%20App-ZlZ%20Parliament-1E293B?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="ZlZ Parliament" />
+  </a>
+  <a href="mailto:techtwenty77@gmail.com">
+    <img src="https://img.shields.io/badge/Email-techtwenty77@gmail.com-0F172A?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email" />
+  </a>
 
-Backend Engineering | AI Engineering | Software Development
+</div>
 
-\<a href="[https://github.com/sopan-das](https://github.com/sopan-das)">\<img src="[https://cdn.simpleicons.org/github/38BDF8](https://cdn.simpleicons.org/github/38BDF8)" width="22" alt="GitHub"/>\</a>  
-\<a href="[https://www.linkedin.com/in/sopan-das-2974a22a6/](https://www.linkedin.com/in/sopan-das-2974a22a6/)">\<img src="[https://cdn.simpleicons.org/linkedin/38BDF8](https://cdn.simpleicons.org/linkedin/38BDF8)" width="22" alt="LinkedIn"/>\</a>  
-\<a href="[https://sopan-das.ai.studio/](https://sopan-das.ai.studio/)">\<img src="[https://cdn.simpleicons.org/googlechrome/38BDF8](https://cdn.simpleicons.org/googlechrome/38BDF8)" width="22" alt="Portfolio"/>\</a>
+<br/>
 
-\<br/>
+### 🧠 Who I Am & What I Build
 
-\<img src="[https://komarev.com/ghpvc/?username=sopan-das&style=flat-square&color=0EA5E9&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=sopan-das\&style=flat-square\&color=0EA5E9\&label=PROFILE+VIEWS)" alt="Profile views"/>
+I'm **Sopan Das**, a backend-focused software engineer and **Lead Systems Architect & AI Expert** at **TECH TWENTY**, also active with **Narsingdi Science & Robotics Lab (NSRL)**. I love turning real-world operational ideas into structured APIs, reliable databases, and practical AI-assisted workflows—with a clean, modern edge.
 
-\</div>
-
----
-
-## 01. About Me
-
-Hey, I'm **Sopan Das**, a Computer Science & Technology student from Bangladesh, passionate about building software and solving real-world problems.
-
-- Focused on Backend Engineering and API development.
-- Working with Python, FastAPI and PostgreSQL.
-- Exploring Artificial Intelligence and intelligent software systems.
-- Interested in clean architecture, database design and application security.
-- Building practical projects to strengthen my engineering skills.
-
-```python
-class SopanDas:
-    name = "Sopan Das"
-    role = "Software Developer"
-
-    interests = [
-        "Backend Engineering",
-        "Artificial Intelligence",
-        "Software Development"
-    ]
-
-    primary_language = "Python"
-
-    motto = "Learn. Build. Break. Improve. Repeat."
-```
+* ⚙️ **Core Focus:** High-clarity backend architecture, relational data modeling, authentication, and production deployments.
+* 🤖 **AI Pivot:** Diving deeper into LLM orchestration, **LangChain / LangGraph**, and automated workflows (**n8n**, API integrations).
+* 🛠️ **Beyond Code:** Hands-on experimentation with **ESP32 / Raspberry Pi**, robotics/FPV hardware, and 3D-printed parts.
 
 ---
 
-## 02. Technical Stack
+### ⚡ Stack & Tools
 
-**Languages**
-
-\<p> \<img src="[https://cdn.simpleicons.org/python/38BDF8](https://cdn.simpleicons.org/python/38BDF8)" height="34" alt="Python" title="Python"/>\&nbsp;\&nbsp; \<img src="[https://cdn.simpleicons.org/java/38BDF8](https://cdn.simpleicons.org/java/38BDF8)" height="34" alt="Java" title="Java"/>\&nbsp;\&nbsp; \<img src="[https://cdn.simpleicons.org/javascript/38BDF8](https://cdn.simpleicons.org/javascript/38BDF8)" height="34" alt="JavaScript" title="JavaScript"/> \</p>
-
-**Backend Development**
-
-\<p>
-\<img src="[https://cdn.simpleicons.org/fastapi/38BDF8](https://cdn.simpleicons.org/fastapi/38BDF8)" height="34" alt="FastAPI" title="FastAPI"/>\&nbsp;\&nbsp;
-\<img src="[https://cdn.simpleicons.org/flask/38BDF8](https://cdn.simpleicons.org/flask/38BDF8)" height="34" alt="Flask" title="Flask"/>\&nbsp;\&nbsp;
-\<img src="[https://cdn.simpleicons.org/sqlalchemy/38BDF8](https://cdn.simpleicons.org/sqlalchemy/38BDF8)" height="34" alt="SQLAlchemy" title="SQLAlchemy"/>
-\</p>
-
-**Database & Tools**
-
-\<p>
-\<img src="[https://cdn.simpleicons.org/postgresql/38BDF8](https://cdn.simpleicons.org/postgresql/38BDF8)" height="34" alt="PostgreSQL" title="PostgreSQL"/>\&nbsp;\&nbsp;
-\<img src="[https://cdn.simpleicons.org/mysql/38BDF8](https://cdn.simpleicons.org/mysql/38BDF8)" height="34" alt="MySQL" title="MySQL"/>\&nbsp;\&nbsp;
-\<img src="[https://cdn.simpleicons.org/git/38BDF8](https://cdn.simpleicons.org/git/38BDF8)" height="34" alt="Git" title="Git"/>\&nbsp;\&nbsp;
-\<img src="[https://cdn.simpleicons.org/github/38BDF8](https://cdn.simpleicons.org/github/38BDF8)" height="34" alt="GitHub" title="GitHub"/>\&nbsp;\&nbsp;
-\<img src="[https://cdn.simpleicons.org/docker/38BDF8](https://cdn.simpleicons.org/docker/38BDF8)" height="34" alt="Docker" title="Docker"/>\&nbsp;\&nbsp;
-\<img src="[https://cdn.simpleicons.org/linux/38BDF8](https://cdn.simpleicons.org/linux/38BDF8)" height="34" alt="Linux" title="Linux"/>
-\</p>
-
-**Web Fundamentals**
-
-\<p> \<img src="[https://cdn.simpleicons.org/html5/38BDF8](https://cdn.simpleicons.org/html5/38BDF8)" height="34" alt="HTML5" title="HTML5"/>\&nbsp;\&nbsp; \<img src="[https://cdn.simpleicons.org/css/38BDF8](https://cdn.simpleicons.org/css/38BDF8)" height="34" alt="CSS" title="CSS"/> \</p>
-
-**Currently Exploring**
-
-- Artificial Intelligence
-- AI-powered applications
-- SQLAlchemy and Alembic
-- Authentication and Application Security
-- Backend Architecture
+| Layer | Technologies |
+| :--- | :--- |
+| **Backend & APIs** | `Python 3.13` `FastAPI` `REST APIs` `Pydantic` `SQLAlchemy` `Alembic` `PyTest` `uv` |
+| **Databases** | `PostgreSQL` `Neon` `SQL` `pgAdmin 4` |
+| **AI & Automation** | `LangChain` `LangGraph` `n8n` `Ollama` `OpenRouter` `Groq API` `Docker` |
+| **Frontend & Infra** | `React` `Next.js` `Vite` `Tailwind CSS` `Linux` `Git` `Vercel` `Render` `Cloudinary` |
 
 ---
 
-## 03. Featured Projects
+### 📌 Highlighted Work
 
-\<table>
-\<tr>
-\<td width="50%" valign="top">
-
-### iBank
-
-**Banking Management System**
-
-An educational banking application focused on backend architecture and financial transaction workflows.
-
-`FastAPI` `PostgreSQL` `SQLAlchemy` `Alembic` `Pytest`
-
-\<a href="[https://github.com/sopan-das/iBank](https://github.com/sopan-das/iBank)">View Repository →\</a>
-
-\</td> \<td width="50%" valign="top">
-
-### NGPI Student Portal
-
-**Student Management Platform**
-
-A web-based student portal project developed for exploring practical web application development.
-
-`HTML` `Web Development`
-
-\<a href="[https://github.com/sopan-das/ngpi-student-portal](https://github.com/sopan-das/ngpi-student-portal)">View Repository →\</a>
-
-\</td>
-\</tr>
-\<tr>
-\<td width="50%" valign="top">
-
-### Blood Donation Form
-
-**Responsive Web Application**
-
-A donor information form featuring dynamic district selection.
-
-`HTML` `CSS` `JavaScript`
-
-\<a href="[https://github.com/sopan-das/Blood_donation_form_for_bloodSocity](https://github.com/sopan-das/Blood_donation_form_for_bloodSocity)">View Repository →\</a>
-
-\</td>
-\<td width="50%" valign="top">
-
-### Personal Portfolio
-
-**Digital Portfolio Website**
-
-A personal website showcasing my background, projects and development journey.
-
-`Web Development` `Frontend`
-
-\<a href="[https://github.com/sopan-das/Sopan_Das_Portfolio](https://github.com/sopan-das/Sopan_Das_Portfolio)">View Repository →\</a>
-
-\</td>
-\</tr>
-\</table>
+* **TaskFlow** — FastAPI & PostgreSQL backend task management system with JWT auth and SMTP email notifications.
+* **Lab Manager** — Full-stack ERP web application for Narsingdi Science & Robotics Lab (FastAPI, PostgreSQL, React, Vite).
+* **ZlZ Parliament PWA** — Progressive web application built with Next.js, FastAPI, and Neon PostgreSQL.
+* **Developer Portfolio** — Personal showcase at [sopan-das.ai.studio](https://sopan-das.ai.studio/).
 
 ---
 
-## 04. GitHub Analytics
+### 📊 GitHub Pulse
 
-\<div align="center">
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=sopan-das&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=sopan-das&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</div>
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=sopan-das&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=sopan-das\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" alt="GitHub Statistics"/>
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=sopan-das&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=sopan-das\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages"/>
-
-\<br/>\<br/>
-
-\<img width="95%" src="[https://github-readme-activity-graph.vercel.app/graph?username=sopan-das&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=sopan-das\&theme=tokyo-night\&hide_border=true\&area=true)" alt="Contribution Activity"/>
-
-\</div>
-
----
-
-## 05. Current Focus
-
-| Area     | Focus                                   |
-| :------- | :-------------------------------------- |
-| Python   | Strengthening fundamentals              |
-| Backend  | FastAPI and REST APIs                   |
-| Database | PostgreSQL and SQLAlchemy               |
-| Security | Authentication and application security |
-| AI       | Exploring AI Engineering                |
-| Projects | Building practical software             |
-
----
-
-## 06. Beyond The Code
-
-I believe software engineering is more than writing code. It's about curiosity, consistency, collaboration and building things that matter.
-
-Outside development, I enjoy technology communities, research, robotics and sharing ideas with fellow learners.
-
----
-
-## 07. Let's Connect
-
-I'm always open to connecting with developers, learning from the community and discussing interesting technology projects.
-
-\<div align="center">
-
-\<a href="[https://github.com/sopan-das](https://github.com/sopan-das)">\<img src="[https://cdn.simpleicons.org/github/38BDF8](https://cdn.simpleicons.org/github/38BDF8)" width="24" alt="GitHub"/>\</a>
-   
-\<a href="[https://www.linkedin.com/in/sopan-das-2974a22a6/](https://www.linkedin.com/in/sopan-das-2974a22a6/)">\<img src="[https://cdn.simpleicons.org/linkedin/38BDF8](https://cdn.simpleicons.org/linkedin/38BDF8)" width="24" alt="LinkedIn"/>\</a>
-   
-\<a href="[https://sopan-das.ai.studio/](https://sopan-das.ai.studio/)">\<img src="[https://cdn.simpleicons.org/googlechrome/38BDF8](https://cdn.simpleicons.org/googlechrome/38BDF8)" width="24" alt="Portfolio"/>\</a>
-
-\<br/>\<br/>
-
-**Learn. Build. Innovate. Repeat.**
-
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:075985,100:0284C7&height=110&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0F172A,50:075985,100:0284C7\&height=110\&section=footer)" width="100%" alt="Footer"/>
-
-\</div>
+<div align="center">
+  <sub>Crafted with clean commits, curiosity, and caffeinated focus.</sub>
+</div>
