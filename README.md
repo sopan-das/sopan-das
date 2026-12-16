@@ -3,7 +3,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0F172A&height=170&section=header&text=Sopan%20Das&fontSize=38&fontAlignY=36&fontColor=38BDF8&desc=Backend%20Engineer%20%7C%20AI%20Systems%20Builder%20%7C%20Tech%20Architect&descAlignY=58&descColor=E2E8F0" width="100%" />
 
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&pause=1400&color=38BDF8&center=true&vCenter=true&repeat=true&width=720&lines=Building+scalable+APIs+%26+rock-solid+backends;Exploring+AI+agents%2C+LLMs+%26+smart+workflows;Shipping+clean+code+from+Narsingdi%2C+Bangladesh+%F0%9F%9A%80" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&pause=1400&color=38BDF8&center=true&vCenter=true&repeat=true&width=720&lines=Building+scalable+APIs+%26+rock-solid+backends;Exploring+AI+agents%2C+LLMs+%26+smart+workflows;Shipping+clean+code+from+Dhaka%2C+Bangladesh+%F0%9F%9A%80" alt="Typing SVG" />
   </a>
 
   <br/>
@@ -11,10 +11,10 @@
   <a href="https://sopan-das.ai.studio/">
     <img src="https://img.shields.io/badge/Portfolio-sopan--das.ai.studio-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio" />
   </a>
-  <a href="https://ziz-parliament-pwa.vercel.app/">
+  <a href="https://lab-manager-xi.vercel.app/login">
     <img src="https://img.shields.io/badge/Live%20App-ZlZ%20Parliament-1E293B?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="ZlZ Parliament" />
   </a>
-  <a href="mailto:techtwenty77@gmail.com">
+  <a href="mailto:sopandas975@gmail.com">
     <img src="https://img.shields.io/badge/Email-techtwenty77@gmail.com-0F172A?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email" />
   </a>
 
